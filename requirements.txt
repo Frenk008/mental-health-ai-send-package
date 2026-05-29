@@ -1,0 +1,9 @@
+ijson
+tqdm
+scikit-learn
+gradio
+transformers
+peft
+accelerate
+bitsandbytes
+safetensors
